@@ -1,0 +1,17 @@
+C:\Users\Lenovo\OneDrive\Dokumente\müasir proqramlaşdırma\ulduz toplama\bin\Debug\net9.0-windows\ulduz toplama.exe
+C:\Users\Lenovo\OneDrive\Dokumente\müasir proqramlaşdırma\ulduz toplama\bin\Debug\net9.0-windows\ulduz toplama.deps.json
+C:\Users\Lenovo\OneDrive\Dokumente\müasir proqramlaşdırma\ulduz toplama\bin\Debug\net9.0-windows\ulduz toplama.runtimeconfig.json
+C:\Users\Lenovo\OneDrive\Dokumente\müasir proqramlaşdırma\ulduz toplama\bin\Debug\net9.0-windows\ulduz toplama.dll
+C:\Users\Lenovo\OneDrive\Dokumente\müasir proqramlaşdırma\ulduz toplama\bin\Debug\net9.0-windows\ulduz toplama.pdb
+C:\Users\Lenovo\OneDrive\Dokumente\müasir proqramlaşdırma\ulduz toplama\obj\Debug\net9.0-windows\ulduz_toplama.Form1.resources
+C:\Users\Lenovo\OneDrive\Dokumente\müasir proqramlaşdırma\ulduz toplama\obj\Debug\net9.0-windows\ulduz_toplama.Properties.Resources.resources
+C:\Users\Lenovo\OneDrive\Dokumente\müasir proqramlaşdırma\ulduz toplama\obj\Debug\net9.0-windows\ulduz toplama.csproj.GenerateResource.cache
+C:\Users\Lenovo\OneDrive\Dokumente\müasir proqramlaşdırma\ulduz toplama\obj\Debug\net9.0-windows\ulduz toplama.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Lenovo\OneDrive\Dokumente\müasir proqramlaşdırma\ulduz toplama\obj\Debug\net9.0-windows\ulduz toplama.AssemblyInfoInputs.cache
+C:\Users\Lenovo\OneDrive\Dokumente\müasir proqramlaşdırma\ulduz toplama\obj\Debug\net9.0-windows\ulduz toplama.AssemblyInfo.cs
+C:\Users\Lenovo\OneDrive\Dokumente\müasir proqramlaşdırma\ulduz toplama\obj\Debug\net9.0-windows\ulduz toplama.csproj.CoreCompileInputs.cache
+C:\Users\Lenovo\OneDrive\Dokumente\müasir proqramlaşdırma\ulduz toplama\obj\Debug\net9.0-windows\ulduz toplama.dll
+C:\Users\Lenovo\OneDrive\Dokumente\müasir proqramlaşdırma\ulduz toplama\obj\Debug\net9.0-windows\refint\ulduz toplama.dll
+C:\Users\Lenovo\OneDrive\Dokumente\müasir proqramlaşdırma\ulduz toplama\obj\Debug\net9.0-windows\ulduz toplama.pdb
+C:\Users\Lenovo\OneDrive\Dokumente\müasir proqramlaşdırma\ulduz toplama\obj\Debug\net9.0-windows\ulduz toplama.genruntimeconfig.cache
+C:\Users\Lenovo\OneDrive\Dokumente\müasir proqramlaşdırma\ulduz toplama\obj\Debug\net9.0-windows\ref\ulduz toplama.dll
